@@ -1,0 +1,130 @@
+
+.roadmap-progress {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.06);
+    margin: 25px 0;
+    color: #172554;
+}
+
+.roadmap-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 22px;
+}
+
+.roadmap-heading h2 {
+    font-size: 25px;
+    margin: 0 0 10px;
+}
+
+.roadmap-heading p,
+.roadmap-week-heading p {
+    color: #64748b;
+    margin: 5px 0;
+    font-size: 14px;
+}
+
+.roadmap-percentage {
+    font-size: 28px;
+    font-weight: 700;
+    color: #2563eb;
+}
+
+.roadmap-progress-track {
+    height: 12px;
+    width: 100%;
+    background: #e2e8f0;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.roadmap-progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #2563eb, #06b6d4);
+    border-radius: 20px;
+    transition: width 0.3s ease;
+}
+
+.roadmap-summary {
+    color: #475569;
+    font-size: 14px;
+    margin: 12px 0 22px;
+}
+
+.roadmap-week {
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 16px;
+    background: #f8fafc;
+}
+
+.roadmap-week-heading h3 {
+    font-size: 17px;
+    margin: 0;
+    color: #1e3a8a;
+}
+
+.roadmap-tasks {
+    display: grid;
+    gap: 14px;
+    margin-top: 18px;
+}
+
+.roadmap-task {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    cursor: pointer;
+    color: #334155;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.roadmap-task input {
+    width: 17px;
+    height: 17px;
+    margin-top: 2px;
+    accent-color: #2563eb;
+    cursor: pointer;
+}
+
+.roadmap-task input:checked + span {
+    color: #64748b;
+    text-decoration: line-through;
+}
+
+.roadmap-saving {
+    color: #2563eb;
+    font-size: 14px;
+}
+
+.roadmap-error {
+    background: #fee2e2;
+    color: #b91c1c;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+@media (max-width: 600px) {
+    .roadmap-progress {
+        padding: 18px;
+    }
+
+    .roadmap-heading {
+        align-items: flex-start;
+    }
+
+    .roadmap-heading h2 {
+        font-size: 21px;
+    }
+
+    .roadmap-percentage {
+        font-size: 23px;
+    }
+}

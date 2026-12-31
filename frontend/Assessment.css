@@ -1,0 +1,88 @@
+
+.assessment-page {
+  min-height: 100vh;
+  background: #f4f7fb;
+  padding: 50px 20px;
+  font-family: Arial, sans-serif;
+}
+
+.assessment-container {
+  max-width: 850px;
+  margin: auto;
+  background: white;
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+}
+
+.assessment-container h1 {
+  color: #14213d;
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.assessment-container > p {
+  color: #64748b;
+  margin-bottom: 35px;
+}
+
+.assessment-question {
+  padding: 22px 0;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.assessment-question h3 {
+  color: #1e293b;
+  font-size: 17px;
+  margin-bottom: 18px;
+}
+
+.assessment-question label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-right: 25px;
+  margin-bottom: 10px;
+  color: #475569;
+  cursor: pointer;
+}
+
+.assessment-question input {
+  accent-color: #2563eb;
+}
+
+.assessment-container button {
+  margin-top: 30px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 14px 25px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.assessment-container button:hover {
+  background: #1d4ed8;
+}
+
+.assessment-result h2 {
+  color: #15803d;
+  margin-bottom: 15px;
+}
+
+.assessment-result p {
+  color: #475569;
+  line-height: 1.8;
+  margin-top: 15px;
+}
+
+@media (max-width: 600px) {
+  .assessment-container {
+    padding: 22px;
+  }
+
+  .assessment-question label {
+    display: flex;
+  }
+}
